@@ -32,7 +32,7 @@ export async function clientLoader() {
     return null;
 }
 
-export default function Threads() {
+export default function Agents() {
     const navigate = useNavigate();
     const getThreads = useSWR(ThreadsService.getThreads.key(), () =>
         ThreadsService.getThreads()
