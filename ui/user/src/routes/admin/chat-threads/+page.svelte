@@ -180,8 +180,8 @@
 			// threads = threadsData;
 			projects = projectsData;
 			users = usersData;
-			// Filter to only include project threads (project: true) and exclude system tasks
-			threads = threadsData;
+			// Filter out task & task runs
+			threads = threadsData.filter((thread) => !thread.taskID && !thread.taskRunID);
 		} catch (error) {
 			console.error('Failed to load data:', error);
 			// Set empty arrays as fallback
