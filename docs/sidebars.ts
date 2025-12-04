@@ -41,6 +41,7 @@ const sidebars = {
         "concepts/mcp-gateway/overview",
         "concepts/mcp-gateway/servers-and-tools",
         "concepts/mcp-gateway/obot-registry",
+        "concepts/mcp-gateway/registry-api",
       ],
     },
     {
