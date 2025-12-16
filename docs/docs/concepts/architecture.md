@@ -8,8 +8,6 @@ Obot is designed to enable organizations to consume MCP servers in an enterprise
 
 ![Obot Platform Architecture](/img/obot-mcp-mgmt.png)
 
-For details on each component, see the [Platform Concepts](/) section of the overview.
-
 ## Key Concepts
 
 - **MCP Clients**: Tools that interact with LLMs and consume MCP servers. These include agents, desktop tools like Cursor, Claude Desktop, VS Code, and Obot Chat.
